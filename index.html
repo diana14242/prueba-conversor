@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conversor de Monedas</title>
+  <link rel="stylesheet" href="/assets/css/style.css">
+  
+</head>
+<body>
+  <div class="container">
+    <h2>Conversor de Pesos Chilenos</h2>
+
+    <input type="number" id="monto" placeholder="Ingrese monto en CLP">
+    <select id="moneda">
+      <option value="dolar">Dólar</option>
+      <option value="euro">Euro</option>
+    </select>
+    <button id="btnConvertir">Convertir</button>
+
+    <p id="resultado"></p>
+    <p id="error"></p>
+
+    <canvas id="grafico"></canvas>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="/assets/js/index.js"></script>
+</body>
+</html>
